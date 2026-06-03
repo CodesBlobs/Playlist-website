@@ -1,0 +1,96 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e94560;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#feca57;stop-opacity:1" />
+    </linearGradient>
+
+    <radialGradient id="glowGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ff6b6b;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" fill="url(#bgGradient)"/>
+
+  <!-- Decorative circles in background -->
+  <circle cx="100" cy="100" r="80" fill="url(#glowGradient)" />
+  <circle cx="400" cy="400" r="100" fill="url(#glowGradient)" />
+
+  <!-- Main geometric design -->
+  <g opacity="0.1">
+    <rect x="50" y="50" width="400" height="400" fill="none" stroke="white" stroke-width="2"/>
+    <rect x="80" y="80" width="340" height="340" fill="none" stroke="white" stroke-width="1"/>
+    <rect x="110" y="110" width="280" height="280" fill="none" stroke="white" stroke-width="1"/>
+  </g>
+
+  <!-- Central vinyl record-like element -->
+  <circle cx="250" cy="250" r="140" fill="url(#accentGradient)" opacity="0.15"/>
+  <circle cx="250" cy="250" r="130" fill="none" stroke="url(#accentGradient)" stroke-width="3" opacity="0.5"/>
+
+  <!-- Vinyl grooves -->
+  <circle cx="250" cy="250" r="110" fill="none" stroke="url(#accentGradient)" stroke-width="1" opacity="0.3"/>
+  <circle cx="250" cy="250" r="90" fill="none" stroke="url(#accentGradient)" stroke-width="1" opacity="0.3"/>
+  <circle cx="250" cy="250" r="70" fill="none" stroke="url(#accentGradient)" stroke-width="1" opacity="0.3"/>
+
+  <!-- Center label -->
+  <circle cx="250" cy="250" r="45" fill="url(#accentGradient)" opacity="0.8"/>
+  <circle cx="250" cy="250" r="35" fill="#1a1a2e"/>
+
+  <!-- Music notes arranged in pattern -->
+  <g fill="url(#accentGradient)" opacity="0.6">
+    <!-- Top left note -->
+    <ellipse cx="120" cy="100" rx="8" ry="12"/>
+    <line x1="128" y1="88" x2="128" y2="60" stroke="url(#accentGradient)" stroke-width="2"/>
+
+    <!-- Top right note -->
+    <ellipse cx="380" cy="110" rx="8" ry="12"/>
+    <line x1="388" y1="98" x2="388" y2="70" stroke="url(#accentGradient)" stroke-width="2"/>
+
+    <!-- Bottom left note -->
+    <ellipse cx="100" cy="420" rx="8" ry="12"/>
+    <line x1="108" y1="408" x2="108" y2="440" stroke="url(#accentGradient)" stroke-width="2"/>
+
+    <!-- Bottom right note -->
+    <ellipse cx="400" cy="380" rx="8" ry="12"/>
+    <line x1="408" y1="368" x2="408" y2="400" stroke="url(#accentGradient)" stroke-width="2"/>
+  </g>
+
+  <!-- Sound wave patterns -->
+  <g stroke="url(#accentGradient)" stroke-width="2" fill="none" opacity="0.4">
+    <!-- Left waves -->
+    <path d="M 80 250 Q 90 240 100 250 T 120 250"/>
+    <path d="M 75 280 Q 85 270 95 280 T 115 280"/>
+    <path d="M 80 220 Q 90 210 100 220 T 120 220"/>
+
+    <!-- Right waves -->
+    <path d="M 420 250 Q 410 240 400 250 T 380 250"/>
+    <path d="M 425 280 Q 415 270 405 280 T 385 280"/>
+    <path d="M 420 220 Q 410 210 400 220 T 380 220"/>
+  </g>
+
+  <!-- Corner accent elements -->
+  <g fill="url(#accentGradient)" opacity="0.3">
+    <polygon points="50,50 80,50 50,80"/>
+    <polygon points="450,50 420,50 450,80"/>
+    <polygon points="50,450 80,470 50,470"/>
+    <polygon points="450,450 420,450 450,480"/>
+  </g>
+
+  <!-- Text area -->
+  <text x="250" y="460" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle" opacity="0.9">
+    MY PLAYLIST
+  </text>
+
+  <text x="250" y="485" font-family="Arial, sans-serif" font-size="12" fill="url(#accentGradient)" text-anchor="middle" opacity="0.7">
+    17 AMAZING TRACKS
+  </text>
+</svg>
